@@ -22,10 +22,22 @@ Network Maintenance: Automated backups, scheduled script executions, and update 
 
 LAB
 <img width="1517" height="1020" alt="image" src="https://github.com/user-attachments/assets/640f2995-0047-43c8-9182-eabc669c8741" />
-step-1
-setting the clock on R1,R2,R3
-<img width="773" height="276" alt="image" src="https://github.com/user-attachments/assets/079782d9-911a-41de-a1b2-a600be174fd5" />
+step-1 &&2
+setting the clock  and timezoneon R1,R2,R3
 
-step -2
+<img width="1003" height="238" alt="image" src="https://github.com/user-attachments/assets/b134ceb1-9229-4e79-8aad-4fb55a0c4d4d" />
+<img width="1093" height="318" alt="image" src="https://github.com/user-attachments/assets/0a76fa1f-af97-434f-9a9c-c49bdbc5e87c" />
+<img width="1287" height="269" alt="image" src="https://github.com/user-attachments/assets/e725a7d2-8461-44a4-bbd9-17b54fb70661" />
+
+step -3
+<img width="1344" height="483" alt="image" src="https://github.com/user-attachments/assets/b90ab13e-eb62-4af9-ab37-c643a1e11330" />
+startum of 1.1.1.1  is 1 and R1 is 2
+
+step -4
+<img width="1509" height="377" alt="image" src="https://github.com/user-attachments/assets/83cd8d9e-15ea-4fd7-9350-10c75448f23a" />
+<img width="1419" height="932" alt="Screenshot 2026-04-30 110911" src="https://github.com/user-attachments/assets/f4f7e7e8-9b20-4ef1-98bb-6a03ebe2a369" />
+<img width="1592" height="730" alt="image" src="https://github.com/user-attachments/assets/2b065244-8f86-4143-ab29-7569d19c11c2" />
+
+
 
 
